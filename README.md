@@ -1,0 +1,5 @@
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/buahrasa01-hub/makefun-tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/buahrasa01-hub/makefun-tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+Tiny, dependency-free Python checkers engine for the make.fun tiny-checkers-01 bounty. Plays 8x8 English draughts with forced captures, multi-jumps, crowning, and deterministic fixed-node iterative deepening backed by alpha-beta search, transposition table, killers, and history. Speaks the `$MAKEFUN_ENV_URL` JSON `/game` and `/move` protocol, returning one legal algebraic move. MIT licensed.
